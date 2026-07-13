@@ -1,2 +1,2 @@
 # ask
-auther-arya kale
+author-arya kale
